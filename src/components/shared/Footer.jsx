@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function Footer() {
     return (
         <footer className="bg-[#0A0A14] w-full rounded-t-[4rem] px-6 md:px-20 pt-24 pb-8 border-t border-white/5 relative z-10 -mt-[4rem]">
@@ -15,22 +17,23 @@ export default function Footer() {
                         </svg>
                     </div>
                     <div className="flex flex-col gap-4">
-                        <h4 className="font-sora font-semibold text-[#E8E6F0] mb-2">Products</h4>
-                        <a href="/products/premium-nose-strips" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Premium Nose Strips</a>
-                        <a href="/products/premium-mouth-tape" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Premium Mouth Tape</a>
+                        <h4 className="font-sora font-semibold text-[#E8E6F0] mb-2">Explore</h4>
+                        <Link to="/catalog" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Products</Link>
+                        <Link to="/science" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Science</Link>
+                        <Link to="/reviews" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Reviews</Link>
                     </div>
                     <div className="flex flex-col gap-4">
                         <h4 className="font-sora font-semibold text-[#E8E6F0] mb-2">Support</h4>
-                        <a href="#" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Contact</a>
-                        <a href="#" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Order Tracking</a>
-                        <a href="#" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">FAQs</a>
+                        <Link to="/policies/contact-information" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Contact</Link>
+                        <Link to="/policies/shipping-policy" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Order Tracking</Link>
+                        <Link to="/faq" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">FAQs</Link>
                     </div>
                     <div className="flex flex-col gap-4">
                         <h4 className="font-sora font-semibold text-[#E8E6F0] mb-2">Legal</h4>
-                        <a href="#" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Privacy Policy</a>
-                        <a href="#" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Refund Policy</a>
-                        <a href="#" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Terms of Service</a>
-                        <a href="#" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Shipping Policy</a>
+                        <Link to="/policies/contact-information" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Privacy Policy</Link>
+                        <Link to="/policies/refund-policy" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Refund Policy</Link>
+                        <Link to="/policies/terms-of-service" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Terms of Service</Link>
+                        <Link to="/policies/shipping-policy" className="font-sora text-[#E8E6F0]/60 hover:text-[#7B61FF] transition-colors text-sm">Shipping Policy</Link>
                     </div>
                 </div>
 

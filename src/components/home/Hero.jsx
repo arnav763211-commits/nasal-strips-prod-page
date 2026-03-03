@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
+import { Link } from 'react-router-dom';
 
 export default function Hero() {
     const heroRef = useRef(null);
@@ -91,9 +92,9 @@ export default function Hero() {
                     Premium nasal strips engineered for athletes. CE & RoHS certified. Delivered across India in 1–3 days.
                 </p>
 
-                <button ref={ctaRef} className="mt-8 bg-accent text-white font-sora font-semibold px-8 py-4 rounded-full plasma-glow magnetic-button overflow-hidden relative group">
+                <Link to="/catalog" ref={ctaRef} className="mt-8 bg-accent text-white font-sora font-semibold px-8 py-4 rounded-full plasma-glow magnetic-button overflow-hidden relative group block w-fit">
                     <span className="relative z-10 text-sm md:text-base">Shop Now — From ₹499</span>
-                </button>
+                </Link>
             </div>
 
             {/* Stats Strip */}

@@ -291,7 +291,7 @@ export default function ProductHero() {
 
                     {/* 1. Breadcrumb */}
                     <div ref={breadcrumbRef} className="font-fira text-[0.68rem] text-[rgba(232,230,240,0.35)] tracking-[0.06em]">
-                        <Link to="/" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Home</Link> &nbsp;/&nbsp; <Link to="/products" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Products</Link> &nbsp;/&nbsp; <span className="text-[rgba(232,230,240,0.55)]">Nose Strips</span>
+                        <Link to="/" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Home</Link> &nbsp;/&nbsp; <Link to="/catalog" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Products</Link> &nbsp;/&nbsp; <span className="text-[rgba(232,230,240,0.55)]">Nose Strips</span>
                     </div>
 
                     {/* 2. Product name + badges */}

@@ -251,7 +251,7 @@ export default function ProductHero() {
                 <div ref={buyBoxRef} className="bg-[rgba(18,18,27,0.6)] backdrop-blur-[20px] rounded-[2rem] border border-[rgba(123,97,255,0.1)] p-[1.5rem] md:p-[1.6rem] lg:p-[2rem] flex flex-col relative w-full overflow-hidden">
 
                     <div ref={breadcrumbRef} className="font-fira text-[0.68rem] text-[rgba(232,230,240,0.35)] tracking-[0.06em]">
-                        <Link to="/" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Home</Link> &nbsp;/&nbsp; <Link to="/products" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Products</Link> &nbsp;/&nbsp; <span className="text-[rgba(232,230,240,0.55)]">Mouth Tape</span>
+                        <Link to="/" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Home</Link> &nbsp;/&nbsp; <Link to="/catalog" className="hover:text-[rgba(232,230,240,0.6)] transition-colors">Products</Link> &nbsp;/&nbsp; <span className="text-[rgba(232,230,240,0.55)]">Mouth Tape</span>
                     </div>
 
                     <h1 ref={titleRef} className="font-sora font-bold text-[clamp(1.4rem,2.2vw,2rem)] text-[#E8E6F0] tracking-[-0.02em] mt-[0.5rem] leading-[1.2]">

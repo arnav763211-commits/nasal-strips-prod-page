@@ -1,0 +1,18 @@
+.flash-glow {
+    box-shadow: 0 0 30px rgba(123, 47, 255, 0.4) !important;
+    border-color: rgba(123, 47, 255, 0.8) !important;
+    transition: box-shadow 0.3s ease-out, border-color 0.3s ease-out;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, margin 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+}
+
+.faq-answer.open {
+    max-height: 500px;
+    opacity: 1;
+    margin-top: 1rem;
+}
